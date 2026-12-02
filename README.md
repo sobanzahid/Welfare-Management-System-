@@ -54,7 +54,7 @@ Welfare-Management-System/
 Currently under development.
 
 ## Author
-Add your name here.
+Soban Zahid.
 
 ---
 
